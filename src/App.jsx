@@ -20,10 +20,10 @@ export default function App() {
             </span>
             <div>
               <h1 className="font-display text-lg font-semibold leading-none text-slate-900">
-                Task Management
+                Task Management Testing
               </h1>
               <p className="text-xs text-slate-700/60">
-                Task management dashboard
+                Task management dashboard Testing
               </p>
             </div>
           </div>
